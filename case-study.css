@@ -9,7 +9,7 @@
   --space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:20px;--space-6:24px;--space-8:32px;--space-10:40px;--space-12:48px;--space-14:56px;--space-16:64px;--space-18:72px;--space-20:80px;--space-22:88px;--space-28:112px;--space-30:120px;--space-38:152px;
 
   --paper:#f6f3ec;--cream:#f6f3ec;--ink:#1d1c1a;--muted:#6b665d;--line:#1d1c1a24;
-  --red:#c91d17;--red-deep:#a81411;--red-soft:#ffb4a0;
+  --red:#c91d17;--red-deep:#a81411;--red-soft:#ffb4a0;--red-light:#fbe2dc;
   --ease:cubic-bezier(.22,1,.36,1);
   --content-max:1200px;--gutter:max(56px,calc((100% - var(--content-max)) / 2))
 }
@@ -23,7 +23,6 @@ body::after{content:"";position:fixed;inset:0;z-index:50;pointer-events:none;opa
 #root .linos-template-page :is(h1,h2,h3,h4,strong,b){font-weight:500}
 #root .linos-template-page{--linos-weight-body:400;--linos-weight-meta:500;--linos-weight-subhead:500;--linos-weight-display:500;--linos-image-surface:#ebe6dc;background:var(--paper)}
 #root .linos-template-page :is(a,button):focus-visible{outline:3px solid var(--red);outline-offset:6px}
-#root .case-study-header .wordmark:focus-visible,#root .linos-template-hero a:focus-visible,#root .linos-template-next-case a:focus-visible{outline-color:var(--paper)}
 ::selection{background:var(--red);color:#fff}
 .case-progress{position:fixed;left:0;top:0;height:3px;width:100%;background:var(--red);transform:scaleX(0);transform-origin:0 50%;z-index:60}
 
@@ -43,28 +42,28 @@ body::after{content:"";position:fixed;inset:0;z-index:50;pointer-events:none;opa
 #root .case-study-nav a[href$="#work"]::after{content:"Work"}
 #root .case-study-nav a[href$="#about"]{display:none}
 #root .case-study-nav a[href$="#process"]{display:none}
-#root .case-study-nav a[href$="#frontera"]::after{content:"About"}
+#root .case-study-nav a[href$="#frontera"]{display:none}
 #root .case-study-nav a[href$=".pdf"]::after{content:"Resume"}
 #root .case-study-nav a[href$="#contact"]::after{content:"Let’s talk"}
 #root .linos-template-page .case-study-nav .nav-cta{background:var(--ink);color:#fff;border-radius:100px;padding:var(--space-3) var(--space-5);white-space:nowrap;font-weight:500;transition:background .5s var(--ease)}
 #root .linos-template-page .case-study-nav .nav-cta:hover{background:var(--red);color:#fff}
 
 /* Hero — red texture, homepage headline treatment */
-#root .linos-template-hero{background:var(--red) url('/assets/red-pattern.webp') top left/auto repeat;color:#fff;padding:var(--space-38) var(--gutter) var(--space-22)}
-#root .linos-template-topline{color:#ffe0d8;margin:0 auto}
-#root .linos-template-topline a{color:#fff}
-#root .linos-template-topline a:hover{color:var(--red-soft)}
+#root .linos-template-hero{background:var(--red-light);color:var(--ink);padding:var(--space-38) var(--gutter) var(--space-22)}
+#root .linos-template-topline{color:var(--red-deep);margin:0 auto}
+#root .linos-template-topline a{color:var(--ink)}
+#root .linos-template-topline a:hover{color:var(--red)}
 #root .linos-template-hero-grid{max-width:none;margin:clamp(56px,6vw,96px) auto 0;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:6%;align-items:end}
-#root .linos-template-eyebrow{color:#ffe0d8;display:flex;align-items:center;gap:var(--space-2);margin-bottom:var(--space-8)}
-#root .linos-template-eyebrow::before{content:"+";font-size:20px;line-height:12px;color:var(--red-soft)}
-#root .linos-template-hero h1{font-size:clamp(58px,7.4vw,118px);font-weight:500;letter-spacing:-.075em;line-height:1.025;color:#fff}
-#root .linos-template-hero .linos-template-red-dot{color:var(--red-soft);font-weight:500;letter-spacing:inherit}
+#root .linos-template-eyebrow{color:var(--red-deep);display:flex;align-items:center;gap:var(--space-2);margin-bottom:var(--space-8)}
+#root .linos-template-eyebrow::before{content:"+";font-size:20px;line-height:12px;color:var(--red)}
+#root .linos-template-hero h1{font-size:clamp(58px,7.4vw,118px);font-weight:500;letter-spacing:-.075em;line-height:1.025;color:var(--ink)}
+#root .linos-template-hero .linos-template-red-dot{color:var(--red);font-weight:500;letter-spacing:inherit}
 #root .linos-template-hero-side{margin-top:0;max-width:none}
-#root .linos-template-summary{font-size:clamp(19px,1.6vw,22px);font-weight:400;letter-spacing:-.015em;line-height:1.6;color:#ffe9e3;max-width:520px;margin:0 0 var(--space-10)}
+#root .linos-template-summary{font-size:clamp(19px,1.6vw,22px);font-weight:400;letter-spacing:-.015em;line-height:1.6;color:#4a3a36;max-width:520px;margin:0 0 var(--space-10)}
 #root .linos-template-meta-grid{gap:var(--space-5) var(--space-6)}
-#root .linos-template-meta-grid div{border-top:1px solid #ffffff40;padding-top:var(--space-4)}
-#root .linos-template-meta-grid span{color:#ffe0d8;margin-bottom:var(--space-2)}
-#root .linos-template-meta-grid strong{font-size:17px;line-height:1.5;color:#fff}
+#root .linos-template-meta-grid div{border-top:1px solid #1d1c1a1f;padding-top:var(--space-4)}
+#root .linos-template-meta-grid span{color:var(--red-deep);margin-bottom:var(--space-2)}
+#root .linos-template-meta-grid strong{font-size:17px;line-height:1.5;color:var(--ink)}
 
 /* Body */
 #root .linos-template-layout{padding:0;width:min(100% - 112px,var(--content-max));max-width:none;grid-template-columns:minmax(144px,184px) minmax(0,1fr);gap:var(--space-16)}
@@ -126,11 +125,10 @@ body::after{content:"";position:fixed;inset:0;z-index:50;pointer-events:none;opa
 
 /* Thanks, next case, footer */
 #root .linos-template-thanks{font-weight:500!important;letter-spacing:-.075em;color:var(--red)!important}
-#root .linos-template-next-case{background:var(--red) url('/assets/red-pattern.webp') top left/auto repeat;position:relative;overflow:hidden;padding:var(--space-18) var(--gutter) var(--space-16)}
-#root .linos-template-next-case::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 85% 80%,#e8463a99 0,transparent 60%);pointer-events:none}
+#root .linos-template-next-case{background:var(--red-light);color:var(--ink);position:relative;overflow:hidden;padding:var(--space-20) var(--gutter) var(--space-16)}
 #root .linos-template-next-case>*{position:relative}
-#root .linos-template-next-case>p{color:#ffe0d8}
-#root .linos-template-next-case a{font-size:clamp(52px,8vw,128px);font-weight:500;letter-spacing:-.075em;line-height:1;border-bottom:1px solid #ffffff40;padding-bottom:var(--space-8);align-items:center}
+#root .linos-template-next-case>p{color:var(--red-deep);margin:0 0 var(--space-6)}
+#root .linos-template-next-case a{margin-top:0;font-size:clamp(48px,5vw,80px);font-weight:500;letter-spacing:-.075em;line-height:1;color:var(--ink);border-bottom:1px solid #1d1c1a1f;padding-bottom:var(--space-10);align-items:center}
 #root .linos-template-next-case a span{transition:transform .9s var(--ease)}
 #root .linos-template-next-case a:hover span{transform:translateX(18px)}
 #root .linos-template-footer{padding:var(--space-8) var(--gutter);min-height:0;font-size:16px;letter-spacing:.02em;font-weight:400;color:var(--muted)}
@@ -164,8 +162,8 @@ body::after{content:"";position:fixed;inset:0;z-index:50;pointer-events:none;opa
   #root .linos-template-quotes{padding:var(--space-6)}
   #root .linos-template-image-block{padding:var(--space-1);border-radius:18px}
   #root .linos-template-image-block img{border-radius:14px}
-  #root .linos-template-next-case{padding:var(--space-12) var(--space-5)}
-  #root .linos-template-next-case a{font-size:clamp(40px,12vw,64px)}
+  #root .linos-template-next-case{padding:var(--space-16) var(--space-5) var(--space-12)}
+  #root .linos-template-next-case a{font-size:clamp(40px,11vw,60px);padding-bottom:var(--space-8)}
   #root .linos-template-footer{padding:var(--space-8) var(--space-5);flex-wrap:wrap}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

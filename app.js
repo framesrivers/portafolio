@@ -11,7 +11,7 @@ document.querySelector('.menu-close').addEventListener('click', () => mobileMenu
 mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => mobileMenu.close()));
 mobileMenu.addEventListener('close', () => { document.body.classList.remove('dialog-open'); menuButton.setAttribute('aria-expanded', 'false'); });
 
-const email = 'hola@marcosrios.com';
+const email = 'hola@marcosuriel.com';
 const copyButton = document.querySelector('#copy-email');
 const copyStatus = document.querySelector('#copy-status');
 copyButton.addEventListener('click', async () => {
@@ -61,10 +61,6 @@ function initMotion(animateIntro = true) {
         .to(visual, { scale: 1, opacity: 1, duration: .4 })
         .to(visual, { scale: .98, opacity: .25, duration: .25, ease: 'none' });
     });
-    reveal('.frontera-copy');
-    reveal('.frontera-photo', null, { rotation: -4, duration: 1.2 });
-    reveal('.about-copy');
-    reveal('.map-shell', null, { rotation: -3, duration: 1.2 });
     gsap.from('.contact-main .line > span', { yPercent: 110, opacity: 0, duration: 1.15, stagger: .12, ease: 'power3.out', scrollTrigger: { trigger: '.contact-section', start: 'top 80%', once: true } });
   });
   motionMedia = gsap.matchMedia();
@@ -72,7 +68,6 @@ function initMotion(animateIntro = true) {
     const sidebar = document.querySelector('.work-sidebar');
     ScrollTrigger.create({ trigger: sidebar, start: 'top 130px', end: () => '+=' + Math.max(0, document.querySelector('.project-gallery').offsetHeight - sidebar.offsetHeight), pin: sidebar, pinSpacing: false, invalidateOnRefresh: true });
     gsap.to('.hero-copy', { y: 70, opacity: .35, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: 1.2 } });
-    gsap.fromTo('.frontera-photo', { yPercent: 8 }, { yPercent: -8, ease: 'none', scrollTrigger: { trigger: '.frontera-section', start: 'top bottom', end: 'bottom top', scrub: 1.2 } });
   });
   ScrollTrigger.refresh();
 }

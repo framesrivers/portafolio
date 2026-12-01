@@ -23,10 +23,10 @@
   <link rel="preload" as="font" href="assets/geist-400.ttf" type="font/ttf" crossorigin>
   <link rel="preload" as="font" href="assets/geist-500.ttf" type="font/ttf" crossorigin>
   <link rel="preload" as="image" href="assets/red-pattern.webp">
-  <link rel="stylesheet" href="styles.css?v=28">
+  <link rel="stylesheet" href="styles.css?v=31">
   <script defer src="assets/gsap.min.js"></script>
   <script defer src="assets/ScrollTrigger.min.js"></script>
-  <script defer src="app.js?v=8"></script>
+  <script defer src="app.js?v=10"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -35,7 +35,6 @@
   <a class="brand" href="#top" aria-label="Marcos Rios home"><img class="brand-logo" src="assets/logo-mr.webp" alt="" width="240" height="211"><span class="brand-name">Marcos<br>Rios</span></a>
   <nav class="nav-island" aria-label="Main navigation">
     <a href="#work">Work<span class="nav-dot"></span></a>
-    <a href="#frontera">About<span class="nav-dot"></span></a>
     <a href="assets/Marcos_Rios_Resume.pdf" download="Marcos_Rios_Resume.pdf">Resume<span class="nav-dot"></span></a>
   </nav>
   <a class="header-contact" href="#contact">Let’s talk <span class="round-icon" aria-hidden="true">↗</span></a>
@@ -43,11 +42,11 @@
 </header>
 <dialog id="mobile-menu" class="mobile-menu" aria-label="Navigation">
   <button class="menu-close" aria-label="Close navigation">Close <span aria-hidden="true">×</span></button>
-  <nav aria-label="Mobile navigation"><a href="#work">Work.</a><a href="#frontera">About.</a><a href="assets/Marcos_Rios_Resume.pdf" download="Marcos_Rios_Resume.pdf">Resume.</a><a href="#contact">Let’s talk.</a></nav>
+  <nav aria-label="Mobile navigation"><a href="#work">Work.</a><a href="assets/Marcos_Rios_Resume.pdf" download="Marcos_Rios_Resume.pdf">Resume.</a><a href="#contact">Let’s talk.</a></nav>
   <span class="mobile-menu-caption">Marcos Rios / UX/UI - Product Designer</span>
 </dialog>
 <main id="main">
-  <section class="hero red-panel" id="top" aria-labelledby="hero-title">
+  <section class="hero light-panel" id="top" aria-labelledby="hero-title">
     <div class="hero-inner container">
       <div class="hero-copy">
         <h1 id="hero-title"><span class="line"><span>Hola,</span></span><span class="line"><span>I’m Marcos<span class="title-period">.</span></span></span></h1>
@@ -90,24 +89,7 @@
   </section>
 
 
-  <section class="frontera-section red-panel" id="frontera" aria-labelledby="frontera-title">
-    <div class="container frontera-inner">
-      <div class="frontera-copy">
-        <p class="eyebrow">FRONTERA</p>
-        <h2 id="frontera-title">Most software assumes<br>one language; one device;<br><span class="soft">one kind of user.</span></h2>
-        <p class="frontera-lead">Growing up in Roma, Texas taught me that access is never a given. People move between Spanish and English without thinking about it. A phone may be the only way a family gets online, and an ordinary trip to the bank or a clinic can take most of an afternoon.</p>
-        <p>The border is not a niche audience. It is where a product’s assumptions are exposed.</p>
-      </div>
-      <div class="photo-shell frontera-photo"><figure class="photo-frame"><img src="assets/little-uri.webp" alt="Marcos as a child" width="1150" height="1242" loading="lazy"></figure></div>
-    </div>
-  </section>
-
-  <section class="about-section container" id="about" aria-labelledby="about-title">
-    <div class="map-col"><div class="photo-shell map-shell"><figure class="photo-frame"><img src="assets/roma-map.webp" alt="Illustrated map of Roma, Texas and Ciudad Miguel Alemán divided by the Rio Grande" width="1150" height="1242" loading="lazy"></figure></div><p class="photo-caption">ROMA, TX ↔ CD. MIGUEL ALEMÁN, TAMPS.</p></div>
-    <div class="about-copy"><p class="eyebrow">LOCATION</p><h2 id="about-title">A designer from<br>a town of 11,000<br><span class="muted">on the river.</span></h2><p class="about-lead">Roma sits on a bluff over the Río Grande, brick buildings from the 1850s still standing on the plaza. I spent my childhood translating — forms, appointment calls, warranty cards — for people who were perfectly capable and just weren’t being spoken to in their own language.</p><p>That is the job I do now, with better tools. I run the research, sketch the flows, build the interface in Figma, and sit with real users until the thing works without me in the room.</p></div>
-  </section>
-
-  <section class="contact-section red-panel" id="contact" aria-labelledby="contact-title"><div class="container"><div class="contact-top"><p>MARCOS RIOS · ROMA, TEXAS</p><span>AVAILABLE FOR FULL-TIME &amp; CONTRACT</span></div><a class="contact-main" href="mailto:hola@marcosrios.com"><h2 id="contact-title"><span class="line"><span>Let’s work</span></span><span class="line"><span>together<span class="title-period">.</span></span></span></h2><span class="contact-arrow" aria-hidden="true">↗</span></a><div class="contact-bottom"><a href="mailto:hola@marcosrios.com">hola@marcosrios.com</a><button class="copy-email" id="copy-email">Copy email <span aria-hidden="true">↗</span></button><span id="copy-status" role="status"></span></div></div></section>
+  <section class="contact-section light-panel" id="contact" aria-labelledby="contact-title"><div class="container"><a class="contact-main" href="mailto:hola@marcosuriel.com"><h2 id="contact-title"><span class="line"><span>Let’s work</span></span><span class="line"><span>together<span class="title-period">.</span></span></span></h2><span class="contact-arrow" aria-hidden="true">↗</span></a><div class="contact-bottom"><a href="mailto:hola@marcosuriel.com">hola@marcosuriel.com</a><button class="copy-email" id="copy-email">Copy email <span aria-hidden="true">↗</span></button><span id="copy-status" role="status"></span></div></div></section>
 </main>
 <footer class="site-footer container"><a href="#top" class="footer-brand">Marcos Rios<span>UX/UI - Product Designer</span></a><span>© <span id="year">2026</span> · ROMA, TEXAS.</span><div class="footer-actions"><button id="motion-toggle" aria-pressed="false">Motion <span id="motion-state">on</span><span class="toggle-indicator" aria-hidden="true"></span></button><a href="#top" class="back-top">Back to top ↑</a></div></footer>
 </body>
