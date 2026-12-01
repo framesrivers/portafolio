@@ -246,3 +246,13 @@ html{scroll-padding-top:64px}
 #root .linos-template-page .case-study-nav a:is(:hover,:focus-visible),#root .linos-template-page .case-study-nav .nav-cta:is(:hover,:focus-visible){color:var(--red);background:linear-gradient(var(--red),var(--red)) no-repeat 50% calc(50% + 11px)/100% 1.5px;background-origin:content-box;background-clip:content-box}
 #root .case-study-header .wordmark img{transition:transform .4s var(--ease)}
 #root .case-study-header .wordmark:hover img{transform:scale(1.08)}
+
+/* Hero: summary and project details sit below the title (was beside it) */
+#root .linos-template-hero-grid{grid-template-columns:1fr;gap:var(--space-10);align-items:start}
+#root .linos-template-summary{max-width:640px;margin-bottom:var(--space-8)}
+#root .linos-template-meta-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:850px){#root .linos-template-meta-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Hero: no "← All work / Case study 0X" line or category label above the title */
+#root .linos-template-hero :is(.linos-template-topline,.linos-template-eyebrow){display:none}
+#root .linos-template-hero-grid{margin-top:0}
