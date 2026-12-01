@@ -271,3 +271,9 @@ html{scroll-padding-top:64px}
 .design-quote figcaption{margin-top:var(--space-6);font-size:17px;letter-spacing:-.022em;color:#4a3a36}
 .design-quote figcaption::before{content:"— "}
 @media(max-width:640px){.quote-section{padding-block:64px}}
+
+/* Menu hover: text turns red and a thin red line grows from the center underneath */
+.nav-island a:not(.nav-logo){background:linear-gradient(var(--red),var(--red)) no-repeat 50% calc(50% + 11px)/0 1.5px;background-origin:content-box;background-clip:content-box;transition:color .3s var(--ease),background-size .4s var(--ease)}
+.nav-island a:not(.nav-logo):is(:hover,:focus-visible){color:var(--red);background-size:100% 1.5px}
+.nav-logo img{transition:transform .4s var(--ease)}
+.nav-logo:hover img{transform:scale(1.08)}

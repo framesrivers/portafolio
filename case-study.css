@@ -240,3 +240,9 @@ html{scroll-padding-top:64px}
   #root .linos-template-hero h1{font-size:clamp(40px,11vw,56px);letter-spacing:-.01em;line-height:1.07}
   #root .linos-template-next-case{padding-top:64px;padding-bottom:var(--space-12)}
 }
+
+/* Menu hover: text turns red and a thin red line grows from the center underneath (same as the homepage) */
+#root .linos-template-page .case-study-nav a{background:linear-gradient(var(--red),var(--red)) no-repeat 50% calc(50% + 11px)/0 1.5px;background-origin:content-box;background-clip:content-box;transition:color .3s var(--ease),background-size .4s var(--ease)}
+#root .linos-template-page .case-study-nav a:is(:hover,:focus-visible),#root .linos-template-page .case-study-nav .nav-cta:is(:hover,:focus-visible){color:var(--red);background:linear-gradient(var(--red),var(--red)) no-repeat 50% calc(50% + 11px)/100% 1.5px;background-origin:content-box;background-clip:content-box}
+#root .case-study-header .wordmark img{transition:transform .4s var(--ease)}
+#root .case-study-header .wordmark:hover img{transform:scale(1.08)}
