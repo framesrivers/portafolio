@@ -44,7 +44,7 @@ body::after{content:"";position:fixed;inset:0;z-index:50;pointer-events:none;opa
 #root .case-study-nav a[href$="#process"]{display:none}
 #root .case-study-nav a[href$="#frontera"]{display:none}
 #root .case-study-nav a[href$=".pdf"]{display:none}
-#root .case-study-nav a[href$="#contact"]::after{content:"Let’s talk"}
+#root .case-study-nav a[href$="#contact"]::after{content:"Contact me"}
 #root .linos-template-page .case-study-nav .nav-cta{background:var(--ink);color:#fff;border-radius:100px;padding:var(--space-3) var(--space-5);white-space:nowrap;font-weight:500;transition:background .5s var(--ease)}
 #root .linos-template-page .case-study-nav .nav-cta:hover{background:var(--red);color:#fff}
 

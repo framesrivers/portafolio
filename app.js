@@ -11,13 +11,6 @@ document.querySelector('.menu-close').addEventListener('click', () => mobileMenu
 mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => mobileMenu.close()));
 mobileMenu.addEventListener('close', () => { document.body.classList.remove('dialog-open'); menuButton.setAttribute('aria-expanded', 'false'); });
 
-const email = 'hola@marcosuriel.com';
-const copyButton = document.querySelector('#copy-email');
-const copyStatus = document.querySelector('#copy-status');
-copyButton.addEventListener('click', async () => {
-  try { await navigator.clipboard.writeText(email); copyStatus.textContent = 'Email copied.'; }
-  catch { copyStatus.textContent = email; }
-});
 document.querySelector('#year').textContent = new Date().getFullYear();
 
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -58,7 +51,7 @@ function initMotion(animateIntro = true) {
         .to(visual, { scale: 1, opacity: 1, duration: .4 })
         .to(visual, { scale: .98, opacity: .25, duration: .25, ease: 'none' });
     });
-    gsap.from('.contact-main .line > span', { yPercent: 110, opacity: 0, duration: 1.15, stagger: .12, ease: 'power3.out', scrollTrigger: { trigger: '.contact-section', start: 'top 80%', once: true } });
+    reveal('.design-quote');
   });
   motionMedia = gsap.matchMedia();
   motionMedia.add('(min-width: 851px)', () => {
