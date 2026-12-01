@@ -148,18 +148,6 @@ h1{font-size:clamp(58px,6.6vw,108px);font-weight:500;letter-spacing:-.075em;line
 /* Contact — blue layout on red texture */
 
 /* Footer */
-.site-footer{padding-block:var(--space-12);display:flex;align-items:center;justify-content:space-between;gap:var(--space-6)}
-.footer-brand{font-size:16px;font-weight:500}
-.footer-brand span{display:block;font-size:16px;color:#6b665d;margin-top:var(--space-1)}
-.site-footer>span{font-size:16px;color:#6b665d;letter-spacing:.02em}
-.footer-actions{display:flex;align-items:center;gap:var(--space-8)}
-.footer-actions button,.back-top{font-size:16px;background:transparent}
-.back-top{display:inline-flex;align-items:center;min-height:44px}
-.footer-actions button{display:flex;gap:var(--space-1);align-items:center;padding:var(--space-3) 0;min-height:44px}
-.toggle-indicator{width:23px;height:12px;border-radius:20px;background:var(--red);margin-left:var(--space-2);position:relative;transition:background .4s var(--ease)}
-.toggle-indicator::after{content:"";width:8px;height:8px;position:absolute;top:2px;right:2px;border-radius:50%;background:#fff;transition:transform .4s var(--ease)}
-.motion-off .toggle-indicator{background:#958f84}
-.motion-off .toggle-indicator::after{transform:translateX(-11px)}
 .dialog-open{overflow:hidden}
 
 @media(max-width:1100px){
@@ -189,7 +177,6 @@ h1{font-size:clamp(58px,6.6vw,108px);font-weight:500;letter-spacing:-.075em;line
   .about-copy h2{font-size:35px}
   .about-copy p.about-lead{font-size:18px}
   .about-copy p:not(.eyebrow){font-size:16px}
-  .footer-actions{gap:var(--space-5)}
 }
 @media(max-width:640px){
   :root{--space-section:96px}
@@ -227,8 +214,6 @@ h1{font-size:clamp(58px,6.6vw,108px);font-weight:500;letter-spacing:-.075em;line
   .about-copy h2{font-size:36px;margin-top:var(--space-6)}
   .about-copy p.about-lead{font-size:18px}
   .about-copy p:not(.eyebrow){font-size:16px}
-  .site-footer{flex-wrap:wrap;padding-block:var(--space-10);gap:var(--space-6)}
-  .footer-actions{width:100%;justify-content:space-between}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 .motion-off{scroll-behavior:auto}

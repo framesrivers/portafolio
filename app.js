@@ -11,21 +11,15 @@ document.querySelector('.menu-close').addEventListener('click', () => mobileMenu
 mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => mobileMenu.close()));
 mobileMenu.addEventListener('close', () => { document.body.classList.remove('dialog-open'); menuButton.setAttribute('aria-expanded', 'false'); });
 
-document.querySelector('#year').textContent = new Date().getFullYear();
-
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 let motionPreference = null;
 try { motionPreference = localStorage.getItem('marcos-motion'); } catch {}
 let motionEnabled = motionPreference ? motionPreference === 'on' : !reducedMotion.matches;
-const motionToggle = document.querySelector('#motion-toggle');
 let motionContext;
 let motionMedia;
 
 function updateMotionLabel() {
   document.documentElement.classList.toggle('motion-off', !motionEnabled);
-  motionToggle.setAttribute('aria-pressed', String(!motionEnabled));
-  motionToggle.setAttribute('aria-label', motionEnabled ? 'Reduce motion' : 'Enable motion');
-  document.querySelector('#motion-state').textContent = motionEnabled ? 'on' : 'off';
 }
 function clearMotion() {
   if (motionMedia) { motionMedia.revert(); motionMedia = null; }
@@ -62,7 +56,6 @@ function initMotion(animateIntro = true) {
   ScrollTrigger.refresh();
 }
 
-motionToggle.addEventListener('click', () => { motionEnabled = !motionEnabled; motionPreference = motionEnabled ? 'on' : 'off'; try { localStorage.setItem('marcos-motion', motionEnabled ? 'on' : 'off'); } catch {} initMotion(false); });
 reducedMotion.addEventListener('change', event => { if (motionPreference === null) { motionEnabled = !event.matches; initMotion(false); } });
 const projectObserver = new IntersectionObserver(entries => {
   entries.forEach(entry => { if (entry.isIntersecting) { document.querySelectorAll('[data-index]').forEach(link => link.classList.toggle('is-active', link.dataset.index === entry.target.dataset.project)); } });
