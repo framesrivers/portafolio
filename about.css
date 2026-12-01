@@ -6,7 +6,8 @@
 
 .about-block{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:var(--space-16);align-items:center;padding-block:88px}
 .about-block+.about-block{padding-top:0}
-.about-block--flip .about-text{order:2}
+.about-block--text{grid-template-columns:minmax(0,1fr)}
+.about-block--text .about-text p,.about-block--text .about-text h2{max-width:720px}
 .about-text h2{font-size:clamp(32px,3.4vw,40px);font-weight:600;letter-spacing:.002em;line-height:1.15}
 .about-text h2 span{color:var(--red)}
 .about-text p{margin-top:var(--space-5);max-width:560px;font-size:17px;line-height:1.47;letter-spacing:-.022em;color:#6b665d}
@@ -14,6 +15,12 @@
 .about-photo{margin:0;max-width:400px;justify-self:center;width:100%}
 .about-photo .photo-frame{border-radius:28px;background:#ebe6dc}
 .about-photo .photo-frame>img{aspect-ratio:.93}
+
+/* Mission statement — the page's lead idea, right under the header */
+.about-mission{padding-top:88px}
+.about-mission h2{max-width:880px;font-size:clamp(32px,4.4vw,48px);font-weight:600;letter-spacing:-.003em;line-height:1.12}
+.about-mission p{max-width:720px;margin-top:var(--space-6);font-size:21px;line-height:1.38;letter-spacing:.011em;color:#3a3631}
+.about-mission p span{color:var(--red)}
 
 .about-next{padding-block:64px}
 .about-next-inner{display:flex;flex-wrap:wrap;gap:var(--space-3)}
@@ -25,8 +32,7 @@
 .nav-island a[aria-current="page"]{color:var(--red)}
 
 @media(max-width:850px){
-  .about-block,.about-block--flip{grid-template-columns:1fr;gap:var(--space-10)}
-  .about-block--flip .about-text{order:0}
+  .about-block{grid-template-columns:1fr;gap:var(--space-10)}
   .about-photo{max-width:360px;justify-self:start}
 }
 @media(max-width:640px){
@@ -34,6 +40,9 @@
   .about-hero h1{font-size:clamp(40px,11vw,56px)}
   .about-hero-lead,.about-text .about-lead{font-size:19px}
   .about-block{padding-block:64px}
+  .about-mission{padding-top:64px}
+  .about-mission h2{font-size:32px}
+  .about-mission p{font-size:19px}
   .about-text h2{font-size:28px}
   .about-photo{max-width:none}
   .about-button{flex:1 1 100%}
