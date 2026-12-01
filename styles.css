@@ -277,3 +277,14 @@ html{scroll-padding-top:64px}
 .nav-island a:not(.nav-logo):is(:hover,:focus-visible){color:var(--red);background-size:100% 1.5px}
 .nav-logo img{transition:transform .4s var(--ease)}
 .nav-logo:hover img{transform:scale(1.08)}
+
+/* Hero name phrases — each phrase gets its own color and type (cycled by app.js) */
+#hero-title{cursor:default}
+.hero-swap-text{display:inline-block}
+.hero-swap-text[data-style="serif"]{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;letter-spacing:-.01em;color:var(--ink)}
+.hero-swap-text[data-style="bubble"]{color:#e0483d}
+.hero-swap-text[data-style="blue"]{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;letter-spacing:-.01em;color:#2f4fc4}
+.hero-swap-text[data-style="mono"]{font-family:"Space Mono",monospace;font-weight:700;letter-spacing:-.06em;word-spacing:-.32em;color:var(--red-deep)}
+.hero-swap-text[data-style="bold"]{font-weight:700;letter-spacing:-.04em;color:var(--ink)}
+.hero-swap-text.is-swapping{animation:hero-swap-in .35s var(--ease)}
+@keyframes hero-swap-in{from{opacity:0;transform:translateY(18%)}}

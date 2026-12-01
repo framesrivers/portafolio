@@ -65,3 +65,44 @@ document.querySelectorAll('.project').forEach(project => projectObserver.observe
 initMotion();
 window.addEventListener('load', () => { if (window.ScrollTrigger && motionEnabled) ScrollTrigger.refresh(); }, { once: true });
 document.fonts.ready.then(() => { if (window.ScrollTrigger && motionEnabled) ScrollTrigger.refresh(); });
+
+// Hero name: hovering the heading cycles "I'm Marcos." through other phrases; a tap steps through them on touch screens
+const heroTitle = document.querySelector('#hero-title');
+const heroSwap = document.querySelector('.hero-swap-text');
+const heroLine = heroSwap.closest('.line');
+const heroPhrases = [
+  { text: 'Marcos', style: 'name' },
+  { text: 'a designer', style: 'serif' },
+  { text: 'a creative', style: 'bubble' },
+  { text: 'a dreamer', style: 'blue' },
+  { text: 'a doer', style: 'mono' },
+  { text: 'a go-getter', style: 'bold' }
+];
+let heroIndex = 0;
+let heroTimer = null;
+
+function showHeroPhrase(index) {
+  heroIndex = index;
+  const phrase = heroPhrases[index];
+  heroSwap.textContent = phrase.text;
+  heroSwap.dataset.style = phrase.style;
+  heroSwap.style.fontSize = '';
+  // Keep long phrases on one line: shrink until the line fits its column
+  const max = heroLine.clientWidth;
+  let size = 1;
+  while (heroLine.firstElementChild.scrollWidth > max && size > .6) {
+    size -= .05;
+    heroSwap.style.fontSize = size + 'em';
+  }
+  if (motionEnabled) { heroSwap.classList.remove('is-swapping'); void heroSwap.offsetWidth; heroSwap.classList.add('is-swapping'); }
+}
+function nextHeroPhrase() { showHeroPhrase(heroIndex % (heroPhrases.length - 1) + 1); }
+function stopHeroPhrases() { clearInterval(heroTimer); heroTimer = null; if (heroIndex !== 0) showHeroPhrase(0); }
+
+heroTitle.addEventListener('pointerenter', event => {
+  if (event.pointerType !== 'mouse' || heroTimer) return;
+  nextHeroPhrase();
+  heroTimer = setInterval(nextHeroPhrase, 650);
+});
+heroTitle.addEventListener('pointerleave', event => { if (event.pointerType === 'mouse') stopHeroPhrases(); });
+heroTitle.addEventListener('click', () => { if (!heroTimer) heroIndex === heroPhrases.length - 1 ? showHeroPhrase(0) : nextHeroPhrase(); });

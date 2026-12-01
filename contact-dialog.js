@@ -1,4 +1,4 @@
-// "Contact me" in the menu (and the case-study footer link) opens an email card.
+// "Contact me" in the menu opens an email card.
 // Without JavaScript the homepage link opens the mail app; case-study links go to the homepage.
 (() => {
   const EMAIL = 'hola@marcosuriel.com';
@@ -50,8 +50,8 @@
     resetTimer = setTimeout(() => { copyButton.textContent = 'Copy email'; status.textContent = ''; }, 2400);
   });
 
-  // The menu's Contact me links and the case-study footer link open the card
-  const menuLinks = '.nav-island a[href^="mailto:"], #mobile-menu a[href^="mailto:"], .case-study-nav a[href$="#contact"], .linos-template-footer a[href$="#contact"]';
+  // The menu's Contact me links open the card
+  const menuLinks = '.nav-island a[href^="mailto:"], #mobile-menu a[href^="mailto:"], .case-study-nav a[href$="#contact"]';
   document.addEventListener('click', event => {
     const link = event.target.closest(menuLinks);
     if (!link || event.metaKey || event.ctrlKey || event.shiftKey) return;
