@@ -40,6 +40,7 @@ body::after{content:"";position:fixed;inset:0;z-index:50;pointer-events:none;opa
 #root .linos-template-page .case-study-nav a::after{font-size:16px}
 #root .case-study-nav a[href$="#top"]::after{content:"Home"}
 #root .case-study-nav a[href$="#work"]::after{content:"Work"}
+#root .case-study-nav a[href$="about.html"]::after{content:"About"}
 #root .case-study-nav a[href$="#about"]{display:none}
 #root .case-study-nav a[href$="#process"]{display:none}
 #root .case-study-nav a[href$="#frontera"]{display:none}

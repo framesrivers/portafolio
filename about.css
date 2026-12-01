@@ -1,0 +1,41 @@
+/* About page — uses the tokens, menu bar and light red panels from styles.css */
+.about-hero .container{padding-top:calc(var(--nav-h) + 88px);padding-bottom:88px}
+.about-hero h1{font-size:clamp(48px,6vw,80px);font-weight:600;letter-spacing:-.015em;line-height:1.05}
+.about-hero .title-period{color:var(--red)}
+.about-hero-lead{margin-top:var(--space-6);max-width:560px;font-size:21px;line-height:1.38;letter-spacing:.011em;color:#4a3a36}
+
+.about-block{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:var(--space-16);align-items:center;padding-block:88px}
+.about-block+.about-block{padding-top:0}
+.about-block--flip .about-text{order:2}
+.about-text h2{font-size:clamp(32px,3.4vw,40px);font-weight:600;letter-spacing:.002em;line-height:1.15}
+.about-text h2 span{color:var(--red)}
+.about-text p{margin-top:var(--space-5);max-width:560px;font-size:17px;line-height:1.47;letter-spacing:-.022em;color:#6b665d}
+.about-text .about-lead{margin-top:var(--space-6);font-size:21px;line-height:1.38;letter-spacing:.011em;color:#3a3631}
+.about-photo{margin:0;max-width:400px;justify-self:center;width:100%}
+.about-photo .photo-frame{border-radius:28px;background:#ebe6dc}
+.about-photo .photo-frame>img{aspect-ratio:.93}
+.about-photo figcaption{margin-top:var(--space-3);font-size:16px;line-height:1.5;color:#6b665d}
+
+.about-next{padding-block:64px}
+.about-next-inner{display:flex;flex-wrap:wrap;gap:var(--space-3)}
+.about-button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 22px;border-radius:980px;font-size:17px;letter-spacing:-.022em;color:var(--ink);box-shadow:inset 0 0 0 1px #1d1c1a52;transition:background .3s var(--ease),color .3s var(--ease)}
+.about-button:hover{background:#1d1c1a0d}
+.about-button--primary{background:var(--ink);color:#fff;box-shadow:none}
+.about-button--primary:hover{background:var(--red)}
+
+.nav-island a[aria-current="page"]{color:var(--red)}
+
+@media(max-width:850px){
+  .about-block,.about-block--flip{grid-template-columns:1fr;gap:var(--space-10)}
+  .about-block--flip .about-text{order:0}
+  .about-photo{max-width:360px;justify-self:start}
+}
+@media(max-width:640px){
+  .about-hero .container{padding-top:calc(var(--nav-h) + 64px);padding-bottom:64px}
+  .about-hero h1{font-size:clamp(40px,11vw,56px)}
+  .about-hero-lead,.about-text .about-lead{font-size:19px}
+  .about-block{padding-block:64px}
+  .about-text h2{font-size:28px}
+  .about-photo{max-width:none}
+  .about-button{flex:1 1 100%}
+}

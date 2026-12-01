@@ -50,8 +50,8 @@
     resetTimer = setTimeout(() => { copyButton.textContent = 'Copy email'; status.textContent = ''; }, 2400);
   });
 
-  // The menu's Contact me links open the card
-  const menuLinks = '.nav-island a[href^="mailto:"], #mobile-menu a[href^="mailto:"], .case-study-nav a[href$="#contact"]';
+  // The menu's Contact me links (and any link marked data-contact) open the card
+  const menuLinks = '.nav-island a[href^="mailto:"], #mobile-menu a[href^="mailto:"], .case-study-nav a[href$="#contact"], a[data-contact]';
   document.addEventListener('click', event => {
     const link = event.target.closest(menuLinks);
     if (!link || event.metaKey || event.ctrlKey || event.shiftKey) return;
