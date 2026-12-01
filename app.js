@@ -27,7 +27,6 @@ let motionEnabled = motionPreference ? motionPreference === 'on' : !reducedMotio
 const motionToggle = document.querySelector('#motion-toggle');
 let motionContext;
 let motionMedia;
-let marqueeTween;
 
 function updateMotionLabel() {
   document.documentElement.classList.toggle('motion-off', !motionEnabled);
@@ -38,7 +37,6 @@ function updateMotionLabel() {
 function clearMotion() {
   if (motionMedia) { motionMedia.revert(); motionMedia = null; }
   if (motionContext) { motionContext.revert(); motionContext = null; }
-  marqueeTween = null;
 }
 function reveal(target, trigger, vars = {}) {
   gsap.from(target, { y: 45, opacity: 0, duration: 1.1, ease: 'power3.out', ...vars, scrollTrigger: { trigger: trigger || target, start: 'top 92%', once: true } });
@@ -54,7 +52,6 @@ function initMotion(animateIntro = true) {
         .from('.hero-intro', { y: 24, opacity: 0, duration: .9 }, .5);
     }
     gsap.to('.scroll-progress', { scaleX: 1, ease: 'none', scrollTrigger: { start: 0, end: 'max', scrub: .4 } });
-    marqueeTween = gsap.to('.marquee-track', { xPercent: -33.333333, duration: 32, ease: 'none', repeat: -1 });
     document.querySelectorAll('.project-visual').forEach(visual => {
       const timeline = gsap.timeline({ scrollTrigger: { trigger: visual, start: 'top 98%', end: 'bottom -30%', scrub: .7 } });
       timeline.fromTo(visual, { scale: .86, opacity: .7 }, { scale: 1, opacity: 1, duration: .35, ease: 'power1.out' })
@@ -79,10 +76,6 @@ const projectObserver = new IntersectionObserver(entries => {
 }, { rootMargin: '-25% 0px -40% 0px', threshold: 0 });
 document.querySelectorAll('.project').forEach(project => projectObserver.observe(project));
 
-const marquee = document.querySelector('.experience-strip');
-marquee.addEventListener('pointerenter', () => marqueeTween?.pause());
-marquee.addEventListener('pointerleave', () => marqueeTween?.resume());
-document.addEventListener('visibilitychange', () => { if (document.hidden) marqueeTween?.pause(); else if (motionEnabled) marqueeTween?.resume(); });
 initMotion();
 window.addEventListener('load', () => { if (window.ScrollTrigger && motionEnabled) ScrollTrigger.refresh(); }, { once: true });
 document.fonts.ready.then(() => { if (window.ScrollTrigger && motionEnabled) ScrollTrigger.refresh(); });
