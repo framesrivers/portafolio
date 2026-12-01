@@ -282,9 +282,14 @@ html{scroll-padding-top:64px}
 #hero-title{cursor:default}
 .hero-swap-text{display:inline-block}
 .hero-swap-text[data-style="serif"]{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;letter-spacing:-.01em;color:var(--ink)}
-.hero-swap-text[data-style="bubble"]{color:#e0483d}
+.hero-swap-text[data-style="bubble"]{color:#d9473c}
 .hero-swap-text[data-style="blue"]{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;letter-spacing:-.01em;color:#2f4fc4}
 .hero-swap-text[data-style="mono"]{font-family:"Space Mono",monospace;font-weight:700;letter-spacing:-.06em;word-spacing:-.32em;color:var(--red-deep)}
 .hero-swap-text[data-style="bold"]{font-weight:700;letter-spacing:-.04em;color:var(--ink)}
 .hero-swap-text.is-swapping{animation:hero-swap-in .35s var(--ease)}
 @keyframes hero-swap-in{from{opacity:0;transform:translateY(18%)}}
+
+/* A quiet trace of the red otomí pattern in the light red bands */
+.light-panel{position:relative;isolation:isolate}
+.light-panel::before{content:"";position:absolute;inset:0;z-index:-1;background:url("assets/red-pattern-light.webp") top left/1056px auto repeat;opacity:.55;pointer-events:none}
+

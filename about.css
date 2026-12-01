@@ -14,7 +14,6 @@
 .about-photo{margin:0;max-width:400px;justify-self:center;width:100%}
 .about-photo .photo-frame{border-radius:28px;background:#ebe6dc}
 .about-photo .photo-frame>img{aspect-ratio:.93}
-.about-photo figcaption{margin-top:var(--space-3);font-size:16px;line-height:1.5;color:#6b665d}
 
 .about-next{padding-block:64px}
 .about-next-inner{display:flex;flex-wrap:wrap;gap:var(--space-3)}

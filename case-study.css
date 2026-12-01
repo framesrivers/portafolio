@@ -257,3 +257,7 @@ html{scroll-padding-top:64px}
 /* Hero: no "← All work / Case study 0X" line or category label above the title */
 #root .linos-template-hero :is(.linos-template-topline,.linos-template-eyebrow){display:none}
 #root .linos-template-hero-grid{margin-top:0}
+
+/* A quiet trace of the red otomí pattern in the light red bands (same as the homepage) */
+#root :is(.linos-template-hero,.linos-template-next-case){position:relative;isolation:isolate}
+#root :is(.linos-template-hero,.linos-template-next-case)::before{content:"";position:absolute;inset:0;z-index:-1;background:url("/assets/red-pattern-light.webp") top left/1056px auto repeat;opacity:.55;pointer-events:none}
