@@ -10,7 +10,7 @@
       <button class="contact-close" type="button" aria-label="Close">×</button>
       <h2 id="contact-dialog-title">Let’s work <span>together.</span></h2>
       <a class="contact-email" href="mailto:${EMAIL}">${EMAIL}</a>
-      <a class="contact-linkedin" href="https://www.linkedin.com/in/marcos-rios-/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
+      <a class="contact-linkedin" href="https://www.linkedin.com/in/marcosuriel/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
       <div class="contact-actions">
         <button class="contact-copy" type="button">Copy email</button>
         <a class="contact-write" href="mailto:${EMAIL}">Write an email</a>
