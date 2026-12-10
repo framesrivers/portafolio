@@ -47,3 +47,31 @@
   .about-photo{max-width:none}
   .about-button{flex:1 1 100%}
 }
+
+/* Headshot beside the page title */
+.about-hero-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:var(--space-16);align-items:center}
+.about-headshot{margin:0;max-width:340px;width:100%;justify-self:end}
+.about-headshot .photo-frame{border-radius:28px;background:#ebe6dc;overflow:hidden}
+.about-headshot img{display:block;width:100%;height:auto;aspect-ratio:900/1066;object-fit:cover}
+
+/* Experience */
+.about-experience{padding-top:88px}
+.about-experience h2{max-width:880px;font-size:clamp(32px,3.4vw,40px);font-weight:600;letter-spacing:.002em;line-height:1.15}
+.about-experience h2 span{color:var(--red)}
+.about-experience-lead{margin-top:var(--space-5);max-width:640px;font-size:19px;line-height:1.42;color:#3a3631}
+.experience-list{list-style:none;margin:var(--space-10) 0 0;padding:0;max-width:880px;border-top:1px solid var(--rule)}
+.experience-list li{display:grid;grid-template-columns:140px minmax(0,1fr);gap:var(--space-6);padding:var(--space-6) 0;border-bottom:1px solid var(--rule)}
+.experience-years{font-size:15px;color:#6b665d;padding-top:3px;font-variant-numeric:tabular-nums}
+.experience-list h3{font-size:21px;font-weight:600;letter-spacing:.002em;line-height:1.25}
+.experience-list p{margin-top:var(--space-2);font-size:17px;line-height:1.47;letter-spacing:-.022em;color:#6b665d;max-width:620px}
+.experience-education{margin-top:var(--space-6);max-width:720px;font-size:15px;line-height:1.5;color:#6b665d}
+
+@media(max-width:850px){
+  .about-hero-grid{grid-template-columns:1fr;gap:var(--space-10)}
+  .about-headshot{justify-self:start;max-width:300px}
+}
+@media(max-width:640px){
+  .about-experience{padding-top:64px}
+  .about-experience h2{font-size:28px}
+  .experience-list li{grid-template-columns:1fr;gap:var(--space-1)}
+}

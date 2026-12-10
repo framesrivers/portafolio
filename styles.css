@@ -293,3 +293,7 @@ html{scroll-padding-top:64px}
 .light-panel{position:relative;isolation:isolate}
 .light-panel::before{content:"";position:absolute;inset:0;z-index:-1;background:url("assets/red-pattern-light.webp") top left/1056px auto repeat;opacity:.55;pointer-events:none}
 
+
+/* Project cards: company line above the title, result in ink */
+.project-meta{font-size:13px;letter-spacing:-.01em;color:#6b665d;margin-bottom:var(--space-2)}
+.project-summary strong{font-weight:500;color:var(--ink)}
