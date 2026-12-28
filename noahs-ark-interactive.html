@@ -458,17 +458,19 @@
   function publicArea(){return val('location')||'Approximate area'}
   function timeText(){return timeChoice==='Choose a date'?(val('dateText')||'Approximate time unknown'):timeChoice}
   function flyerTimeText(){if(timeChoice==='Choose a date')return timeText();const day=new Date();if(timeChoice==='Yesterday')day.setDate(day.getDate()-1);return new Intl.DateTimeFormat(flyerSpanish?'es-US':'en-US',{month:'short',day:'numeric',year:'numeric'}).format(day)}
+  const flyerWords={Dog:'Perro',Cat:'Gato',Bird:'Pájaro',Rabbit:'Conejo',Reptile:'Reptil','Other pet':'Otra mascota',Pet:'Mascota','Safe with finder':'A salvo con quien la encontró','Sighting only':'Solo fue vista'};
+  const flyerWord=text=>flyerSpanish?(flyerWords[text]||text):text;
   function render(){
     const type=val('type'),petName=val('name'),description=val('description');
     const area=publicArea(),phone=val('phone'),time=timeText(),status=foundStatusText();
     const displayName=petName||(reportMode==='found'?(type||'Pet')+' found':'Name not provided');
-    const flyerDetails=[petName?type:'',description,reportMode==='found'?status:''].filter(Boolean).join(' · ');
+    const flyerDetails=[petName?flyerWord(type):'',description,reportMode==='found'?flyerWord(status):''].filter(Boolean).join(' · ');
     $('reviewName').textContent=displayName;
     $('reviewType').textContent=type||'Pet type not selected';
     $('reviewDescription').textContent=(description||(photoPresent?'Photo attached; no written details added.':'No identifying details added yet.'))+(reportMode==='found'&&status?' · '+status:'');
     $('reviewArea').textContent=area;$('reviewTime').textContent=time;$('reviewPhone').textContent=phone||'Phone number not entered';
     $('publicSummary').textContent=(photoPresent?'The '+(photos.length>1?'pet photos':'pet photo')+', details, ':'The pet details, ')+area+', '+time.toLowerCase()+', and the phone number '+(phone||'you enter')+' '+(reportMode==='found'&&status?'with “'+status+'” ':'')+'will appear on the public flyer. Anyone can save or share it.';
-    $('flyerHeading').textContent=petName||type||'Pet';
+    $('flyerHeading').textContent=petName||flyerWord(type||'Pet');
     $('flyerDescription').textContent=flyerDetails;$('flyerDescription').hidden=!flyerDetails;
     $('flyerArea').textContent=area;$('flyerTime').textContent=flyerTimeText();
     $('flyerPhone').textContent=(flyerSpanish?'Llama o envía un mensaje al ':'Call or text ')+phone;
