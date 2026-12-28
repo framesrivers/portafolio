@@ -288,3 +288,12 @@ html{scroll-padding-top:64px}
 /* Project cards: company line above the title, result in ink */
 .project-meta{font-size:13px;letter-spacing:-.01em;color:#6b665d;margin-bottom:var(--space-2)}
 .project-summary strong{font-weight:500;color:var(--ink)}
+
+/* Short About — last thing before the contact form, on the same two columns */
+.about-brief{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:var(--space-16);align-items:start;padding-bottom:var(--space-section)}
+.about-brief h2{font-size:clamp(32px,3.4vw,40px);font-weight:600;letter-spacing:.002em;line-height:1.15}
+.about-brief h2 span{color:var(--red)}
+.about-brief p{max-width:560px;margin-top:var(--space-5);font-size:17px;line-height:1.47;letter-spacing:-.022em;color:#6b665d}
+.about-brief .about-brief-lead{margin-top:0;font-size:21px;line-height:1.38;letter-spacing:.011em;color:#3a3631}
+@media(max-width:850px){.about-brief{grid-template-columns:1fr;gap:var(--space-6)}}
+@media(max-width:640px){.about-brief h2{font-size:28px}.about-brief .about-brief-lead{font-size:19px}}
