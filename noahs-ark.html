@@ -19,7 +19,7 @@
     <link rel="icon" href="/favicon-32.png?v=3" type="image/png" sizes="32x32">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
     <title>Noah's Ark — Marcos Uriel</title>
-    <script type="module" crossorigin src="/assets/main-Cj0X-IVX-v27.js"></script>
+    <script type="module" crossorigin src="/assets/main-Cj0X-IVX-v28.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/main-v5P9lvSU-v2.css">
     <link rel="preload" as="font" href="/assets/geist-400.ttf" type="font/ttf" crossorigin>
     <link rel="preload" as="font" href="/assets/geist-500.ttf" type="font/ttf" crossorigin>
@@ -27,12 +27,33 @@
     <script defer src="/assets/gsap.min.js"></script>
     <script defer src="/assets/ScrollTrigger.min.js"></script>
     <script defer src="/case-study.js?v=2"></script>
-<link rel="stylesheet" href="/contact-dialog.css?v=2">
-<script defer src="/contact-dialog.js?v=5"></script>
+<link rel="stylesheet" href="/contact-form.css?v=2">
+<script defer src="/contact-form.js?v=1"></script>
 <link rel="stylesheet" href="/back-to-top.css?v=1">
 <script defer src="/back-to-top.js?v=1"></script>
 </head>
   <body>
     <div id="root"></div>
+<section class="contact-form-section" id="contact" aria-labelledby="contact-title">
+  <div class="contact-form-inner">
+    <div>
+      <h2 id="contact-title" tabindex="-1">Let’s work <span>together.</span></h2>
+      <ul class="contact-direct">
+        <li><a href="mailto:hola@marcosuriel.com">hola@marcosuriel.com</a></li>
+        <li><a href="https://www.linkedin.com/in/marcosuriel/" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </div>
+    <form class="contact-form" action="https://formsubmit.co/hola@marcosuriel.com" method="POST">
+      <input type="hidden" name="_subject" value="New message from marcosuriel.com">
+      <input type="hidden" name="_template" value="table">
+      <input class="contact-trap" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="contact-field"><label for="contact-name">Name</label><input id="contact-name" name="name" type="text" autocomplete="name" required aria-describedby="contact-name-error"><p class="contact-error" id="contact-name-error"></p></div>
+      <div class="contact-field"><label for="contact-email">Email</label><input id="contact-email" name="email" type="email" autocomplete="email" required aria-describedby="contact-email-error"><p class="contact-error" id="contact-email-error"></p></div>
+      <div class="contact-field"><label for="contact-message">Message</label><textarea id="contact-message" name="message" rows="5" required aria-describedby="contact-message-error"></textarea><p class="contact-error" id="contact-message-error"></p></div>
+      <button class="contact-send" type="submit">Send message</button>
+      <p class="contact-result" role="status" tabindex="-1"></p>
+    </form>
+  </div>
+</section>
   </body>
 </html>

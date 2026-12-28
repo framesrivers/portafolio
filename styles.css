@@ -39,7 +39,7 @@ main{overflow-x:hidden;width:100%;max-width:100%}
 /* Red texture from the red site */
 .red-panel{background-color:var(--red);background-image:url("assets/red-pattern.webp");background-position:top left;background-repeat:repeat;color:#fff}
 
-/* Light red panels — hero and quote */
+/* Light red panels — hero */
 .light-panel{background:var(--red-light);color:var(--ink)}
 .light-panel .line:nth-child(2),.light-panel .title-period{color:var(--red)}
 .light-panel .hero-intro p{color:#4a3a36}
@@ -262,15 +262,6 @@ html{scroll-padding-top:64px}
   .hero h1{font-size:clamp(40px,11vw,56px);letter-spacing:-.01em;line-height:1.07}
 }
 
-/* Closing design quote */
-.quote-section{padding-block:88px}
-.design-quote{margin:0;max-width:880px}
-.design-quote blockquote{margin:0}
-.design-quote p{font-size:clamp(26px,3.4vw,40px);font-weight:600;letter-spacing:.002em;line-height:1.2}
-.design-quote p span{color:var(--red)}
-.design-quote figcaption{margin-top:var(--space-6);font-size:17px;letter-spacing:-.022em;color:#4a3a36}
-.design-quote figcaption::before{content:"— "}
-@media(max-width:640px){.quote-section{padding-block:64px}}
 
 /* Menu hover: text turns red and a thin red line grows from the center underneath */
 .nav-island a:not(.nav-logo){background:linear-gradient(var(--red),var(--red)) no-repeat 50% calc(50% + 11px)/0 1.5px;background-origin:content-box;background-clip:content-box;transition:color .3s var(--ease),background-size .4s var(--ease)}

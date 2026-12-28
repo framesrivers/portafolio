@@ -45,7 +45,6 @@ function initMotion(animateIntro = true) {
         .to(visual, { scale: 1, opacity: 1, duration: .4 })
         .to(visual, { scale: .98, opacity: .25, duration: .25, ease: 'none' });
     });
-    reveal('.design-quote');
   });
   motionMedia = gsap.matchMedia();
   motionMedia.add('(min-width: 851px)', () => {

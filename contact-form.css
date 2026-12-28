@@ -1,0 +1,39 @@
+/* Contact form — last section of every page. Loaded next to styles.css and case-study.css, so it carries its own values. */
+.contact-form-section{position:relative;isolation:isolate;padding-block:88px;background:#fbe2dc;color:#1d1c1a;font-family:Geist,sans-serif}
+/* Same faint red pattern as the page headers */
+.contact-form-section::before{content:"";position:absolute;inset:0;z-index:-1;background:url("/assets/red-pattern-light.webp") top left/1056px auto repeat;opacity:.55;pointer-events:none}
+/* Case studies: the light red "Next case study" band is right above, so the two read as one. Its pattern is anchored to the bottom to meet this one */
+#root+.contact-form-section{padding-top:0}
+#root .linos-template-next-case::before{background-position:left bottom}
+.contact-form-section *{box-sizing:border-box}
+.contact-form-inner{width:min(100% - 44px,980px);margin-inline:auto;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:64px;align-items:start}
+.contact-form-section h2{margin:0;font-size:clamp(32px,4.4vw,48px);font-weight:600;letter-spacing:-.003em;line-height:1.08;outline:none}
+.contact-form-section h2 span{color:#c91d17}
+.contact-direct{margin:20px 0 0;padding:0;list-style:none;font-size:17px;letter-spacing:-.022em}
+.contact-direct a{display:inline-flex;align-items:center;min-height:44px;color:#1d1c1a;text-decoration:underline;text-decoration-color:#1d1c1a40;text-underline-offset:4px;transition:color .3s}
+.contact-direct a:hover{color:#c91d17;text-decoration-color:currentColor}
+.contact-form{display:grid;gap:20px;margin:0}
+.contact-field label{display:block;margin-bottom:8px;font-size:16px;font-weight:500;line-height:1.5}
+.contact-field :is(input,textarea){display:block;width:100%;min-height:48px;margin:0;padding:11px 16px;border:1px solid #857f75;border-radius:12px;background:#fff;color:#1d1c1a;font:400 17px/1.47 Geist,sans-serif;letter-spacing:-.022em;appearance:none}
+.contact-field textarea{min-height:152px;resize:vertical}
+.contact-field :is(input,textarea):focus-visible{border-color:#1d1c1a;outline:3px solid #c91d17;outline-offset:2px}
+.contact-field [aria-invalid=true]{border-color:#a81411;box-shadow:inset 0 0 0 1px #a81411}
+.contact-error{margin:8px 0 0;font-size:16px;line-height:1.5;color:#a81411}
+.contact-error:empty{display:none}
+.contact-trap{display:none}
+.contact-send{justify-self:start;min-height:48px;padding:0 26px;border:0;border-radius:980px;background:#1d1c1a;color:#fff;font:400 17px/1 Geist,sans-serif;letter-spacing:-.022em;cursor:pointer;transition:background .3s}
+.contact-send:hover{background:#c91d17}
+.contact-send[aria-disabled=true]{background:#5f5a52;cursor:default}
+.contact-form-section :is(a,button):focus-visible{outline:3px solid #c91d17;outline-offset:4px}
+.contact-result{margin:0;font-size:17px;line-height:1.47;letter-spacing:-.022em}
+.contact-result a{color:#a81411}
+.contact-form.is-sent>:not(.contact-result){display:none}
+.contact-form.is-sent .contact-result{font-size:21px;line-height:1.38;letter-spacing:.011em}
+@media(max-width:850px){.contact-form-inner{grid-template-columns:minmax(0,1fr);gap:40px}}
+@media(max-width:640px){
+  /* Extra room below so the back-to-top arrow never covers the send button */
+  .contact-form-section{padding-block:64px 96px}
+  .contact-form-inner{width:calc(100% - 40px)}
+  .contact-form-section h2{font-size:32px}
+  .contact-send{justify-self:stretch}
+}
