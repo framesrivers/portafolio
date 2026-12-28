@@ -16,7 +16,7 @@
   <title>Marcos Uriel — Product Designer</title>
   <script>
     // Old links used /?case=slug; send them to the standalone case study pages.
-    (function () { var c = new URLSearchParams(location.search).get('case'); if (/^(noahs-ark|linos-pharmacy|crm-ai)$/.test(c || '')) location.replace(c + '.html'); })();
+    (function () { var c = new URLSearchParams(location.search).get('case'); if (/^(dell-checkout|noahs-ark|linos-pharmacy|crm-ai)$/.test(c || '')) location.replace(c + '.html'); })();
   </script>
   <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
     <link rel="icon" href="/favicon-32.png?v=3" type="image/png" sizes="32x32">
@@ -27,7 +27,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Space+Mono:wght@700&display=swap&text=%20-.Iacdegimnorstv%E2%80%99">
-  <link rel="stylesheet" href="styles.css?v=55">
+  <link rel="stylesheet" href="styles.css?v=56">
   <script defer src="assets/gsap.min.js"></script>
   <script defer src="assets/ScrollTrigger.min.js"></script>
   <script defer src="app.js?v=15"></script>
@@ -70,23 +70,29 @@
   <section id="work" class="work-section container" aria-labelledby="work-title">
     <aside class="work-sidebar">
       <h2 id="work-title" class="sr-only">Selected work</h2>
-      <nav class="project-index" aria-label="Project index"><a href="#project-crm" data-index="crm" class="is-active"><span class="index-marker"></span>CRM AI<span>01</span></a><a href="#project-noah" data-index="noah"><span class="index-marker"></span>Noah’s Ark<span>02</span></a><a href="#project-lino" data-index="lino"><span class="index-marker"></span>Lino’s Pharmacy<span>03</span></a></nav>
+      <nav class="project-index" aria-label="Project index"><a href="#project-dell" data-index="dell" class="is-active"><span class="index-marker"></span>Dell Checkout<span>01</span></a><a href="#project-crm" data-index="crm"><span class="index-marker"></span>CRM AI<span>02</span></a><a href="#project-noah" data-index="noah"><span class="index-marker"></span>Noah’s Ark<span>03</span></a><a href="#project-lino" data-index="lino"><span class="index-marker"></span>Lino’s Pharmacy<span>04</span></a></nav>
     </aside>
     <div class="project-gallery">
+      <article class="project" id="project-dell" data-project="dell">
+        <div class="project-shell"><a class="project-visual dell-visual" href="dell-checkout.html" aria-label="Read Dell Checkout case study"><div class="project-image-wrap"><img src="assets/project-dell-checkout-thumb.webp" alt="Recreated checkout screen on step 2 of 4, with one plainly worded question, against a golden background" width="1400" height="1400"></div><span class="project-number" aria-hidden="true">01</span></a></div>
+        <div class="project-heading"><div><p class="project-meta">Dell · B2B e-commerce</p><h3>Dell Checkout</h3></div></div>
+        <p class="project-summary">I interviewed small-business buyers and redesigned the checkout with plainer wording, clear progress and less back and forth. <strong>It launched in 2021.</strong></p>
+        <a class="text-link" href="dell-checkout.html">Read case study <span class="round-icon" aria-hidden="true">↗</span></a>
+      </article>
       <article class="project" id="project-crm" data-project="crm">
-        <div class="project-shell"><a class="project-visual crm-visual" href="crm-ai.html" aria-label="Read CRM AI case study"><div class="project-image-wrap"><img src="assets/project-crm-ai-thumb-v2.webp" alt="CRM AI support assistant beside a case workspace on a desktop monitor against a slate blue background" width="1400" height="1400"></div><span class="project-number" aria-hidden="true">01</span></a></div>
+        <div class="project-shell"><a class="project-visual crm-visual" href="crm-ai.html" aria-label="Read CRM AI case study"><div class="project-image-wrap"><img src="assets/project-crm-ai-thumb-v2.webp" alt="CRM AI support assistant beside a case workspace on a desktop monitor against a slate blue background" width="1400" height="1400" loading="lazy"></div><span class="project-number" aria-hidden="true">02</span></a></div>
         <div class="project-heading"><div><p class="project-meta">H-E-B · Internal tool</p><h3>CRM AI</h3></div></div>
         <p class="project-summary">At H-E-B, I studied two support questions that kept associates searching while customers waited, then designed a guided assistant inside Salesforce. <strong>All 10 participants completed their support tasks in prototype testing.</strong></p>
         <a class="text-link" href="crm-ai.html">Read case study <span class="round-icon" aria-hidden="true">↗</span></a>
       </article>
       <article class="project" id="project-noah" data-project="noah">
-        <div class="project-shell"><a class="project-visual noah-visual" href="noahs-ark.html" aria-label="Read Noah’s Ark case study"><div class="project-image-wrap"><img src="assets/project-noahs-ark-phone-v2.webp" alt="Noah’s Ark mobile app home screen on a floating phone against a pale lavender background" width="1400" height="1400" loading="lazy"></div><span class="project-number" aria-hidden="true">02</span></a></div>
+        <div class="project-shell"><a class="project-visual noah-visual" href="noahs-ark.html" aria-label="Read Noah’s Ark case study"><div class="project-image-wrap"><img src="assets/project-noahs-ark-phone-v2.webp" alt="Noah’s Ark mobile app home screen on a floating phone against a pale lavender background" width="1400" height="1400" loading="lazy"></div><span class="project-number" aria-hidden="true">03</span></a></div>
         <div class="project-heading"><div><p class="project-meta">Freelance · Mobile app</p><h3>Noah’s Ark</h3></div></div>
         <p class="project-summary">I moved missing- and found-pet reporting to the first screen and rebuilt the report as two short steps and a review. <strong>In testing, all 5 participants found the report and submitted it.</strong></p>
         <a class="text-link" href="noahs-ark.html">Read case study <span class="round-icon" aria-hidden="true">↗</span></a>
       </article>
       <article class="project" id="project-lino" data-project="lino">
-        <div class="project-shell"><a class="project-visual lino-visual" href="linos-pharmacy.html" aria-label="Read Lino’s Pharmacy case study"><div class="project-image-wrap"><img src="assets/project-linos-pharmacy-thumb-v2.webp" alt="Lino’s Pharmacy Meet Pablo homepage on a laptop beside a text conversation with Pablo on a phone" width="1400" height="1400" loading="lazy"></div><span class="project-number" aria-hidden="true">03</span></a></div>
+        <div class="project-shell"><a class="project-visual lino-visual" href="linos-pharmacy.html" aria-label="Read Lino’s Pharmacy case study"><div class="project-image-wrap"><img src="assets/project-linos-pharmacy-thumb-v2.webp" alt="Lino’s Pharmacy Meet Pablo homepage on a laptop beside a text conversation with Pablo on a phone" width="1400" height="1400" loading="lazy"></div><span class="project-number" aria-hidden="true">04</span></a></div>
         <div class="project-heading"><div><p class="project-meta">Freelance · Healthcare website</p><h3>Lino’s Pharmacy</h3></div></div>
         <p class="project-summary">I redesigned how patients find Pablo, Lino’s text-and-phone assistant, starting with refills and medication questions. <strong>In testing, 7 of 10 patients found Pablo and completed a task by text or call.</strong></p>
         <a class="text-link" href="linos-pharmacy.html">Read case study <span class="round-icon" aria-hidden="true">↗</span></a>
